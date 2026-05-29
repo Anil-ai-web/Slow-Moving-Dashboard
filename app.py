@@ -11,7 +11,7 @@ import streamlit as st
 
 # =========================================================
 # Slow / Non-Moving Materials Ageing Dashboard
-# Author/Brand: @BAJRABHANU
+# Author/Brand@Anil Kumar Padhi
 # =========================================================
 
 st.set_page_config(
