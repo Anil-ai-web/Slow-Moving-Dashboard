@@ -463,7 +463,7 @@ st.markdown(
     <div class="main-header">
         <h1>📦 Slow Moving / Non-Moving Materials Ageing Dashboard</h1>
         <p>Upload SAP slow-moving material export and review ageing, stock value exposure, plant-wise blockage, high-risk items, and action priorities.</p>
-        <span class="brand-pill">Built for @ANIL KUMAR PADHI • GitHub + Streamlit Ready</span>
+        <span class="brand-pill">Built By • ANIL KUMAR PADHI • </span>
     </div>
     """,
     unsafe_allow_html=True,
